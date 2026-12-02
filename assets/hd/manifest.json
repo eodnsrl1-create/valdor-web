@@ -69,6 +69,26 @@
   "spr_char_mage_96.png",
   "spr_char_elf_96.png",
   "spr_char_cleric_96.png",
-  "spr_npc_town_96.png"
+  "spr_npc_town_96.png",
+  "spr_boss_astral_320.png",
+  "spr_boss_astral_h_320.png",
+  "spr_boss_boreas_320.png",
+  "spr_boss_ignis_320.png",
+  "spr_boss_mordecai_320.png",
+  "spr_boss_venom_320.png",
+  "spr_mob_abyss_yeti_96.png",
+  "spr_mob_blizzard_acolyte_96.png",
+  "spr_mob_frost_stalker_96.png",
+  "spr_mob_gargoyle_96.png",
+  "spr_mob_glacial_sentinel_96.png",
+  "spr_mob_goblin_96.png",
+  "spr_mob_golem_96.png",
+  "spr_mob_hound_96.png",
+  "spr_mob_imp_96.png",
+  "spr_mob_orc_96.png",
+  "spr_mob_skeleton_96.png",
+  "spr_mob_slime_96.png",
+  "spr_mob_wolf_96.png",
+  "spr_mob_wraith_96.png"
  ]
 }
