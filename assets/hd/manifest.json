@@ -89,6 +89,25 @@
   "spr_mob_skeleton_96.png",
   "spr_mob_slime_96.png",
   "spr_mob_wolf_96.png",
-  "spr_mob_wraith_96.png"
+  "spr_mob_wraith_96.png",
+  "prop_field_env_x3.png",
+  "prop_dungeon_gate_venom_x3.png",
+  "prop_field_dungeon_gates_x3.png",
+  "prop_town_facilities_x3.png",
+  "fx_crit_hit_32_x2.png",
+  "fx_wall_hit_32_x2.png",
+  "fx_skl_battle_cry_x2.png",
+  "fx_skl_chain_lightning_x2.png",
+  "fx_skl_iron_will_x2.png",
+  "fx_skl_mana_surge_x2.png",
+  "fx_skl_sanctuary_ward_x2.png",
+  "fx_skl_smite_ray_x2.png",
+  "fx_skl_tactical_roll_x2.png",
+  "fx_skl_wind_step_x2.png",
+  "fx_drop_burst_32_x2.png",
+  "fx_drop_beam_epic_x2.png",
+  "fx_drop_beam_legendary_x2.png",
+  "fx_enh_success_x2.png",
+  "fx_enh_fail_x2.png"
  ]
 }
