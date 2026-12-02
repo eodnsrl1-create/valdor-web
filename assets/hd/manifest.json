@@ -64,6 +64,11 @@
   "bg_field_hl79_ground.jpg",
   "bg_field_hl79_overlay.png",
   "bg_field_fr79_ground.jpg",
-  "bg_field_fr79_overlay.png"
+  "bg_field_fr79_overlay.png",
+  "spr_char_warrior_96.png",
+  "spr_char_mage_96.png",
+  "spr_char_elf_96.png",
+  "spr_char_cleric_96.png",
+  "spr_npc_town_96.png"
  ]
 }
